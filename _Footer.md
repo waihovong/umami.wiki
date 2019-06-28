@@ -1,4 +1,4 @@
-Credits to <br>
+Contributors <br>
 Wai Ho Vong <br>
 Tyndall Ye <br>
 Ben Zhu <br>
